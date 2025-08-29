@@ -26,7 +26,6 @@ El **29 de agosto**, tuve la oportunidad de compartir un espacio con la comunida
 
 Algunas de las tecnologías utilizadas en los ejemplos:
 
-- [LangChain](https://www.langchain.com/) – para la construcción de cadenas y agentes.
 - [smolagents](https://huggingface.co/docs/smolagents) – para agentes ligeros y personalizables.
 - Modelos de lenguaje OpenSource (ej: LLaMA, Mistral, Gemma).
 - Integraciones con APIs externas.
